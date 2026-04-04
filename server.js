@@ -11,10 +11,13 @@ const errorMiddleware = require("./middlewares/error-middleware");
 
 
 //cors
-const  corsOptions ={
-    origin: "http://localhost:5173",
-    methods:"GET, POST, PUT, DELETE, PATCH, HEAD",
-    credentials : true,
+const corsOptions = {
+  origin: [
+    "http://localhost:5173",
+    "https://user-management-frontend-4uu0x300w-ritukushwaha07s-projects.vercel.app"
+  ],
+  methods: "GET, POST, PUT, DELETE, PATCH, HEAD",
+  credentials: true,
 };
 
 app.use(cors(corsOptions));
